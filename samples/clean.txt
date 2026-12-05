@@ -1,0 +1,6 @@
+# Synthetic valid BOLT 12 offers with + continuation
+
+lno1zcss9mk8y3wkklfvevcrszlmu23kfrxh49px20665dqwmn4p72pksese
+
+lno1pgrxxmmxvejk293pqthvwfzadd7j+
+ejes8q9lhc4rvjxd022zv5l44g6qah82ru5rdpnpj

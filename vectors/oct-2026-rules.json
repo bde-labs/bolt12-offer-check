@@ -1,0 +1,62 @@
+[
+  {
+    "name": "clean-coffee-description",
+    "bolt12": "lno1pgrxxmmxvejk293pqthvwfzadd7jejes8q9lhc4rvjxd022zv5l44g6qah82ru5rdpnpj",
+    "expect": "valid",
+    "expect_reason": null
+  },
+  {
+    "name": "rlo-u202e-in-description",
+    "bolt12": "lno1pgykxmmxvejktc5q4ctzzqhwcuj966ma9n9nqwqtl032xeyv6755yeflt235pmww58egx6rxry",
+    "expect": "invalid",
+    "expect_reason": "text-safety"
+  },
+  {
+    "name": "newline-u000a-in-description",
+    "bolt12": "lno1pgxxxmmxvejk2znvd9hx2vskyypwa3eyt44h6txtxquqh7lz5djge4afgfjn7k4rgrkuag0jsd5xvxg",
+    "expect": "invalid",
+    "expect_reason": "text-safety"
+  },
+  {
+    "name": "line-separator-u2028-in-issuer",
+    "bolt12": "lno1zg98x6r0wr3gp2rfde33vggzamrjghtt05kvkvpcp0a79gmy3nt6jsn98ad2xs8de6sl9qmgvcvs",
+    "expect": "invalid",
+    "expect_reason": "text-safety"
+  },
+  {
+    "name": "paragraph-separator-u2029-in-issuer",
+    "bolt12": "lno1zg98x6r0wr3gp2tfde33vggzamrjghtt05kvkvpcp0a79gmy3nt6jsn98ad2xs8de6sl9qmgvcvs",
+    "expect": "invalid",
+    "expect_reason": "text-safety"
+  },
+  {
+    "name": "private-use-ue000-in-description",
+    "bolt12": "lno1pgrkjar9dhhgpqqkyypwa3eyt44h6txtxquqh7lz5djge4afgfjn7k4rgrkuag0jsd5xvxg",
+    "expect": "invalid",
+    "expect_reason": "text-safety"
+  },
+  {
+    "name": "features-leading-zero-byte-odd-bit",
+    "bolt12": "lno1pgrxxmmxvejk2rqzqqppvggzamrjghtt05kvkvpcp0a79gmy3nt6jsn98ad2xs8de6sl9qmgvcvs",
+    "expect": "invalid",
+    "expect_reason": "offer-fields"
+  },
+  {
+    "name": "features-single-zero-byte",
+    "bolt12": "lno1pgrxxmmxvejk2rqpqqtzzqhwcuj966ma9n9nqwqtl032xeyv6755yeflt235pmww58egx6rxry",
+    "expect": "invalid",
+    "expect_reason": "offer-fields"
+  },
+  {
+    "name": "unassigned-cn-u0378-in-description-warn",
+    "bolt12": "lno1pgyxxmmxvejktndczcss9mk8y3wkklfvevcrszlmu23kfrxh49px20665dqwmn4p72pksese",
+    "expect": "valid",
+    "expect_reason": null
+  },
+  {
+    "name": "non-iso-currency-lowercase-warn",
+    "bolt12": "lno1qcph2umypqqkgzsxvdhkven9v5tzzqhwcuj966ma9n9nqwqtl032xeyv6755yeflt235pmww58egx6rxry",
+    "expect": "valid",
+    "expect_reason": null
+  }
+]

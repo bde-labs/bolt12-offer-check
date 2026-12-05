@@ -1,0 +1,2 @@
+# Synthetic invalid offer containing U+202E in offer_description
+lno1pgykxmmxvejktc5q4ctzzqhwcuj966ma9n9nqwqtl032xeyv6755yeflt235pmww58egx6rxry
